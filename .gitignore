@@ -1,0 +1,35 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment files
+.env
+.env.*
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+
+# Sensitive Google OAuth/token files
+credentials.json
+token.json
+tokens/
+
+# Local runtime history/log artifacts
+history/
+app bckup.txt
+app2 bckup.txt
+
+# SQLite database files
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+
